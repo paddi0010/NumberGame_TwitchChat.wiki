@@ -13,3 +13,5 @@ As you can see, the Commands with a "!" you can change the command whoever you l
 You can search for the Function, it marked in green.
 
 You can see the Messages and you can cange it whatever you like.
+
+![Screenshot 2024-02-11 164833](https://github.com/paddi0010/NumberGame_TwitchChat/assets/105525732/2320be12-67c1-43d1-ae0f-994dc108af93)
