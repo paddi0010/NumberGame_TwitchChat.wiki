@@ -4,7 +4,7 @@ Willkommen auf den NumberGame_TwitchChat Wiki!
 
 Hier kannst du nach Informationen über das Number Game für den Twitch Chat suchen.
 
-[]()
+[Anpassen]()
 []()
 
 
