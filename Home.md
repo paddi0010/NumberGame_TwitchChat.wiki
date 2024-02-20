@@ -1,1 +1,19 @@
+## DE
+
+Willkommen auf den NumberGame_TwitchChat Wiki!
+
+Hier kannst du nach Informationen über das Number Game für den Twitch Chat suchen.
+
+[]()
+[]()
+
+
+
+## EN
 Welcome to the NumberGame_TwitchChat wiki!
+
+Here you can search for Informations about the Number Game for Twitch Chat.
+
+[How to Start](https://github.com/paddi0010/NumberGame_TwitchChat/wiki/How-to-start)
+
+[Customize](https://github.com/paddi0010/NumberGame_TwitchChat/wiki/Customize)
