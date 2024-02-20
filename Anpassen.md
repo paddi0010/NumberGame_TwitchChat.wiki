@@ -12,6 +12,7 @@ Ihr könnt auch die einzelnen Commands, mit den einen "!" beginnen, sehen. Diese
 
 Ihr müsst zuerst bei den Commands nach der entsprechenden Funktion schauen, ich habe diese mal grün markiert.
 
-Du solltest dann die einzelnen Nachrichten sehen, diese sind für den entsprechenden Command, hier ein Bild, um es übersichtlicher zu machen.
-
 ![Screenshot 2024-02-11 164833](https://github.com/paddi0010/NumberGame_TwitchChat/assets/105525732/2320be12-67c1-43d1-ae0f-994dc108af93)
+
+Ihr solltet dann die einzelnen Nachrichten sehen, diese sind für den entsprechenden Command, hier ein Bild, um es übersichtlicher zu machen.
+
